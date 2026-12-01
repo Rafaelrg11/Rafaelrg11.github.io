@@ -1,0 +1,15 @@
+/* Personalización de la plantilla para el Sistema de Gestión Integral. */
+/* Se reemplazan las fotografías de la plantilla por degradados con los colores del proyecto. */
+header.masthead {
+  background: linear-gradient(135deg, #1b5e20 0%, #39a900 55%, #7cb342 100%);
+}
+header.masthead::before { background-color: rgba(0, 0, 0, 0.15); }
+.call-to-action { background: linear-gradient(135deg, #263238 0%, #1b5e20 100%); }
+.call-to-action::before { background-color: transparent; }
+.panel { display: flex; align-items: center; justify-content: center; font-size: 7rem; }
+.panel-1 { background: linear-gradient(135deg, #1b5e20, #43a047); }
+.panel-2 { background: linear-gradient(135deg, #0d47a1, #26a69a); }
+.panel-3 { background: linear-gradient(135deg, #37474f, #7cb342); }
+.cifra { font-size: 3rem; font-weight: 700; color: #2e7d32; }
+.features-icons .features-icons-item .features-icons-icon i { font-size: 4.5rem; }
+a { color: #2e7d32; }
